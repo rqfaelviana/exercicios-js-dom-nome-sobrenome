@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Questao 03</title>
+
+    <style>
+      body {
+        font-family: Arial, sans-serif;
+        margin: 20px;
+      }
+
+      form {
+        display: grid;
+        grid-template-columns: 150px 1fr;
+        gap: 10px 20px;
+        max-width: 400px;
+      }
+
+      label {
+        text-align: right;
+        padding-right: 10px;
+        font-weight: bold;
+      }
+
+      input {
+        padding: 5px;
+      }
+
+      #cadastrar {
+        grid-column: 2;
+        padding: 8px 15px;
+        margin-top: 10px;
+        cursor: pointer;
+      }
+
+      #resultado {
+        margin-top: 20px;
+        font-weight: bold;
+        color: green;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>Formulário de Cadastro</h1>
+
+    <form id="formCadastro" onsubmit="return false;">
+      <label for="nome">Nome completo:</label>
+      <input type="text" id="nome" />
+
+      <label for="dataNasc">Data de nascimento:</label>
+      <input type="date" id="dataNasc" />
+
+      <label for="rua">Rua:</label>
+      <input type="text" id="rua" />
+
+      <label for="numero">Número:</label>
+      <input type="number" id="numero" />
+
+      <label for="cidade">Cidade:</label>
+      <input type="text" id="cidade" />
+
+      <label for="uf">Estado (UF):</label>
+      <input type="text" id="uf" />
+
+      <button id="cadastrar" onclick="cadastrarUsuario()">Cadastrar</button>
+    </form>
+
+    <p id="resultado"></p>
+
+    <script src="questao03.js"></script>
+  </body>
+</html>
